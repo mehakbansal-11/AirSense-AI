@@ -162,6 +162,24 @@ Predictions and analytical results depend on the available dataset and the model
 - Enhance interactive visualizations and pollution trend analysis.
 - Expand city-level comparisons and analytical features.
 
+📸 Application Screenshots
+
+1. Interactive Dashboard
+
+The dashboard provides an overview of air quality data, pollution trends, and key statistics.
+
+
+
+2. AQI Prediction
+
+Predict the Air Quality Index using pollutant readings and the trained regression model.
+
+
+
+3. City Clustering
+
+Explore pollution patterns by grouping cities using the K-Means clustering algorithm.
+
 ## 👩‍💻 Author
 
 **Mehak**  
