@@ -1,4 +1,4 @@
-# 🌫️ AirSense AI
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/6f913314-4952-49ca-8238-c1ea77a5e45b" /># 🌫️ AirSense AI
 
 ### Air Quality Analysis, Prediction & Pollution Pattern Clustering
 
@@ -162,24 +162,25 @@ Predictions and analytical results depend on the available dataset and the model
 - Enhance interactive visualizations and pollution trend analysis.
 - Expand city-level comparisons and analytical features.
 
-📸 Application Screenshots
+## 📸 Application Screenshots
 
-1. Interactive Dashboard
+### 1. Interactive Dashboard
 
 The dashboard provides an overview of air quality data, pollution trends, and key statistics.
 
+![AirSense AI Dashboard](./screenshots/dashboard.png)
 
-
-2. AQI Prediction
+### 2. AQI Prediction
 
 Predict the Air Quality Index using pollutant readings and the trained regression model.
 
+![AQI Prediction](./screenshots/aqipredict.png)
 
-
-3. City Clustering
+### 3. City Clustering
 
 Explore pollution patterns by grouping cities using the K-Means clustering algorithm.
 
+![City Clustering](./screenshots/cityclustering.png)
 ## 👩‍💻 Author
 
 **Mehak**  
