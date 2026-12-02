@@ -1,4 +1,4 @@
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/6f913314-4952-49ca-8238-c1ea77a5e45b" /># 🌫️ AirSense AI
+# 🌫️ AirSense AI
 
 ### Air Quality Analysis, Prediction & Pollution Pattern Clustering
 
